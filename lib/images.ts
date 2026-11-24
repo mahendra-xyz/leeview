@@ -21,7 +21,6 @@ export const images: StockImage[] = [
   { url: "/images/work/roof-replacement-during.jpg", alt: "Roof replacement in progress — new slates being laid", tags: ["roof-repair", "property-maintenance"], real: true },
   { url: "/images/work/roof-repair-before.jpg", alt: "Roof repair — exposed structure before work", tags: ["roof-repair", "property-maintenance"], real: true },
   { url: "/images/work/roof-repair-after.jpg", alt: "Roof repair completed — tiles restored", tags: ["roof-repair", "property-maintenance"], real: true },
-  { url: "/images/work/kitchen-renovation.jpg", alt: "Kitchen renovation — before and after", tags: ["interior-renovations"], real: true },
 
   { url: "/images/work/exterior-painting-1.jpg", alt: "Exterior painting in progress — side wall render", tags: ["painting", "property-maintenance"], real: true },
   { url: "/images/work/exterior-painting-2.jpg", alt: "Exterior house painting — scaffolding up, work underway", tags: ["painting", "property-maintenance"], real: true },
@@ -58,7 +57,6 @@ export const images: StockImage[] = [
 export const heroImages = [
   { url: "/images/work/driveway-pressure-wash.jpg", alt: "Driveway pressure washing — before and after", fit: "cover" as const },
   { url: "/images/work/garden-landscaping.jpg", alt: "Garden landscaping transformation — before and after", fit: "contain" as const },
-  { url: "/images/work/kitchen-renovation.jpg", alt: "Kitchen renovation — before and after", fit: "cover" as const },
   { url: "/images/work/hedge-tree-work.jpg", alt: "Hedge trimming and tree surgery — before and after", fit: "cover" as const },
 ];
 

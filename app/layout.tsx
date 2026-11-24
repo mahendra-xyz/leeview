@@ -27,7 +27,6 @@ export const metadata: Metadata = {
     "home renovation Cork",
     "home renovations Cork",
     "interior renovation Cork",
-    "kitchen renovation Cork",
     "bathroom renovation Cork",
     "garden maintenance Cork",
     "gardening services Cork",

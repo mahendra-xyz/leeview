@@ -51,12 +51,6 @@ const assets = [
     platform: "Instagram",
   },
   {
-    title: "Before/After - Kitchen",
-    size: "1080 × 1080 px",
-    file: "/social/before-after-kitchen.html",
-    platform: "Instagram",
-  },
-  {
     title: "Before/After - Roof",
     size: "1080 × 1080 px",
     file: "/social/before-after-roof.html",

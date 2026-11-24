@@ -167,11 +167,10 @@ export const services: Service[] = [
   {
     slug: "interior-renovations",
     title: "Interior Renovations",
-    tagline: "Home renovation specialists in Cork — kitchens, bathrooms, and beyond.",
+    tagline: "Home renovation specialists in Cork — bathrooms, flooring, and beyond.",
     description:
-      "Trusted home renovation company in Cork and Ballincollig. From full kitchen fit-outs and bathroom renovations to complete room overhauls, we handle home renovations from start to finish. Whether stripping back to bare walls or refreshing an existing space, we deliver a clean, professional result. Cork's local choice for interior renovations and home improvement.",
+      "Trusted home renovation company in Cork and Ballincollig. From bathroom renovations and new flooring to complete room overhauls, we handle home renovations from start to finish. Whether stripping back to bare walls or refreshing an existing space, we deliver a clean, professional result. Cork's local choice for interior renovations and home improvement.",
     includes: [
-      "Kitchen renovation and full fit-out Cork",
       "Bathroom and wet room renovation Cork",
       "Flooring — tiling, laminate, and vinyl",
       "Plastering and drylining",
