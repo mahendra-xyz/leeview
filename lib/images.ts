@@ -21,6 +21,9 @@ export const images: StockImage[] = [
   { url: "/images/work/roof-replacement-during.jpg", alt: "Roof replacement in progress — new slates being laid", tags: ["roof-repair", "property-maintenance"], real: true },
   { url: "/images/work/roof-repair-before.jpg", alt: "Roof repair — exposed structure before work", tags: ["roof-repair", "property-maintenance"], real: true },
   { url: "/images/work/roof-repair-after.jpg", alt: "Roof repair completed — tiles restored", tags: ["roof-repair", "property-maintenance"], real: true },
+  { url: "/images/work/roof-flashing-repair-before.jpg", alt: "Roof repair — tiles lifted to expose damaged flashing and rotten battens at the wall abutment", tags: ["roof-repair", "property-maintenance"], real: true },
+  { url: "/images/work/roof-flashing-repair-membrane.jpg", alt: "Roof repair in progress — new breathable membrane and timber battens fitted", tags: ["roof-repair", "property-maintenance"], real: true },
+  { url: "/images/work/roof-flashing-repair-retiling.jpg", alt: "Roof repair in progress — tiles being relaid over new membrane and battens", tags: ["roof-repair", "property-maintenance"], real: true },
 
   { url: "/images/work/exterior-painting-1.jpg", alt: "Exterior painting in progress — side wall render", tags: ["painting", "property-maintenance"], real: true },
   { url: "/images/work/exterior-painting-2.jpg", alt: "Exterior house painting — scaffolding up, work underway", tags: ["painting", "property-maintenance"], real: true },
