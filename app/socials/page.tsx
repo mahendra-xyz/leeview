@@ -9,6 +9,12 @@ const assets = [
     platform: "Facebook",
   },
   {
+    title: "Facebook Ad - Roof Repairs",
+    size: "1080 × 1350 px",
+    file: "/social/facebook-ad-roofing.html",
+    platform: "Facebook",
+  },
+  {
     title: "Google Business Banner",
     size: "1192 × 360 px",
     file: "/social/google-business-banner.html",
